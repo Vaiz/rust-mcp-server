@@ -90,4 +90,4 @@ jobs:
       run: cargo quickinstall cargo-deny
 
     - name: cargo-deny
-      run: cargo deny check --allow license-not-encountered
+      run: cargo deny check
