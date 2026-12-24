@@ -2,7 +2,7 @@ use std::{collections::HashMap, sync::Arc};
 
 use rmcp::{
     ErrorData,
-    model::{ListToolsResult, PaginatedRequestParams, ServerInfo},
+    model::{ListToolsResult, PaginatedRequestParams, ServerConfig},
     service::{NotificationContext, RequestContext},
 };
 
@@ -200,7 +200,7 @@ impl Server {
 }
 
 impl rmcp::ServerHandler for Server {
-    fn get_info(&self) -> ServerInfo {
+    fn get_info(&self) -> ServerConfig {
         use rmcp::model::{
             Implementation, InitializeResult, ProtocolVersion, ServerCapabilities, ToolsCapability,
         };
