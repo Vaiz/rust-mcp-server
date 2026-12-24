@@ -1,6 +1,6 @@
 [package]
 name = "rust-mcp-server"
-version = "0.4.1"
+version = "0.4.2"
 edition.workspace = true
 rust-version.workspace = true
 description = "An MCP server for Rust development"
